@@ -1,4 +1,4 @@
-## Hi there 👋
+I'm Tausif, a CSE student at Daffodil International University, Dhaka. I'm building a web app for coaching centres and learning bug hunting.
 
 <!--
 **tausifhasan003/tausifhasan003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
